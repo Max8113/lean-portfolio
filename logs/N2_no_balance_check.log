@@ -1,0 +1,4 @@
+negative/N2_no_balance_check.lean:11:76: error: Tactic `decide` proved that the proposition
+  total (stepBuggy { a := 10, b := 0 } { authorized := true, dir := Dir.aToB, amount := 50 }) =
+    total { a := 10, b := 0 }
+is false

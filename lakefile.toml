@@ -1,0 +1,8 @@
+name = "lean_portfolio"
+defaultTargets = ["Ledger", "Payment"]
+
+[[lean_lib]]
+name = "Ledger"
+
+[[lean_lib]]
+name = "Payment"

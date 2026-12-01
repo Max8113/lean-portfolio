@@ -1,0 +1,5 @@
+'Ledger.step_total' depends on axioms: [propext, Quot.sound]
+'Ledger.run_total' depends on axioms: [propext, Quot.sound]
+'Ledger.step_unauthorized' depends on axioms: [propext]
+'Ledger.run_unauthorized' depends on axioms: [propext]
+'Ledger.underfunded_rejected' depends on axioms: [propext, Quot.sound]

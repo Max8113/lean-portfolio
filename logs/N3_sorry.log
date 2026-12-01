@@ -1,0 +1,2 @@
+negative/N3_sorry.lean:4:8: warning: declaration uses `sorry`
+'overdraft_allowed' depends on axioms: [sorryAx]
